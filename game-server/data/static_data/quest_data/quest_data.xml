@@ -38255,34 +38255,38 @@
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="12501" name="Dastardly Daru" nameId="1140159" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12501" name="Dastardly Daru" nameId="1140159" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<selectable_reward_item item_id="166050007" count="2"/>
 			<selectable_reward_item item_id="166050008" count="2"/>
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230142 230143" seq="0" var="0" count="12" />
 	</quest>
-	<quest id="12502" name="Hazard Pay" nameId="1140160" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12502" name="Hazard Pay" nameId="1140160" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<selectable_reward_item item_id="166050005" count="3"/>
 			<selectable_reward_item item_id="166050006" count="3"/>
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="701734" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12503" name="Spy in Hiding" nameId="1140161" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12503" name="Spy in Hiding" nameId="1140161" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231483" seq="0" var="0" count="2" />
 	</quest>
 	<quest id="12504" name="The Unwalking Wounded" nameId="1140162" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="12505" name="Knocking On Their Door" nameId="1140163" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12505" name="Knocking On Their Door" nameId="1140163" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231199" seq="0" var="0" count="2" />
 	</quest>
 	<quest id="12506" name="Military Intelligence?" nameId="1140164" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
@@ -38294,12 +38298,13 @@
 		</rewards>
 		<quest_drop npc_id="230900" item_id="182213510" drop_each_member="1" collecting_step="1"/>
 	</quest>
-	<quest id="12507" name="A Deadly Distraction" nameId="1140165" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12507" name="A Deadly Distraction" nameId="1140165" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="232908 232909 232910" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="12508" name="Ally or Enemy?" nameId="1140166" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12508" name="Ally or Enemy?" nameId="1140166" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38317,13 +38322,15 @@
 			<quest_work_item item_id="182213307"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12510" name="A Scout in Need" nameId="1140168" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12510" name="A Scout in Need" nameId="1140168" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="12511" name="Clearing the Slippery Slope" nameId="1140169" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" use_class_reward="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12511" name="Clearing the Slippery Slope" nameId="1140169" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" cannot_share="true" use_class_reward="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="5615533"/>
+		<quest_kill npc_ids="230209 230210 230211 230212 230213 230214 230216 230217 230218 230219 230220 230221" seq="0" var="0" count="12" />
+		<quest_kill npc_ids="230215" seq="0" var="1" count="1" />
 		<start_conditions>
 			<finished quest_id="12510"/>
 		</start_conditions>
@@ -38359,7 +38366,7 @@
 		<gunner_selectable_reward item_id="101900932"/>
 		<rider_selectable_reward item_id="102100778" count="1"/>
 	</quest>
-	<quest id="12512" name="Deep Blue Something" nameId="1140170" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12512" name="Deep Blue Something" nameId="1140170" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213308" count="3"/>
 		</collect_items>
@@ -38368,7 +38375,7 @@
 		</rewards>
 		<quest_drop npc_id="701750" item_id="182213308" drop_each_member="1"/>
 	</quest>
-	<quest id="12513" name="The Nose Always Knows" nameId="1140171" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12513" name="The Nose Always Knows" nameId="1140171" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213309" count="6"/>
 		</collect_items>
@@ -38378,12 +38385,13 @@
 		<quest_drop npc_id="230207" item_id="182213309" drop_each_member="1"/>
 		<quest_drop npc_id="230208" item_id="182213309" drop_each_member="1"/>
 	</quest>
-	<quest id="12514" name="Loras' Little Acre" nameId="1140172" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12514" name="Loras' Little Acre" nameId="1140172" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230225 230178" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="12515" name="They Eat Anything" nameId="1140173" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12515" name="They Eat Anything" nameId="1140173" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213310" count="8"/>
 		</collect_items>
@@ -38392,33 +38400,39 @@
 		</rewards>
 		<quest_drop npc_id="230222" item_id="182213310" drop_each_member="1"/>
 	</quest>
-	<quest id="12516" name="Attacking the Wind" nameId="1140174" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12516" name="Attacking the Wind" nameId="1140174" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230231" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12517" name="Facing the Frillnecks" nameId="1140175" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12517" name="Facing the Frillnecks" nameId="1140175" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230226" seq="0" var="0" count="15" />
 	</quest>
-	<quest id="12518" name="Try Hitting It" nameId="1140176" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12518" name="Try Hitting It" nameId="1140176" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="701736" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="12519" name="Unsafe Haven" nameId="1140177" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12519" name="Unsafe Haven" nameId="1140177" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230233" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12520" name="Prepare the Red Carpet" nameId="1140178" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12520" name="Prepare the Red Carpet" nameId="1140178" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="5615533">
 			<selectable_reward_item item_id="162000119" count="33"/>
 			<selectable_reward_item item_id="162000120" count="33"/>
 		</rewards>
+		<quest_kill npc_ids="230236" seq="0" var="0" count="6" />
+		<quest_kill npc_ids="230237" seq="0" var="1" count="8" />
 	</quest>
-	<quest id="12521" name="It Looked Like a Plant" nameId="1140179" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12521" name="It Looked Like a Plant" nameId="1140179" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213311" count="1"/>
 		</collect_items>
@@ -38432,7 +38446,7 @@
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="12523" name="It's a Metaphor, Silly" nameId="1140181" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12523" name="It's a Metaphor, Silly" nameId="1140181" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213312" count="1"/>
 		</collect_items>
@@ -38441,10 +38455,11 @@
 		</rewards>
 		<quest_drop npc_id="231211" item_id="182213312" drop_each_member="1"/>
 	</quest>
-	<quest id="12524" name="Many Balaur Died for This Information" nameId="1140182" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12524" name="Many Balaur Died for This Information" nameId="1140182" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231213" seq="0" var="0" count="3" />
 	</quest>
 	<quest id="12525" name="Cleaning Up Their Messes" nameId="1140183" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
@@ -38454,12 +38469,13 @@
 			<quest_work_item item_id="182213313"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12526" name="Bulbus Bulbs of Bulbiness" nameId="1140184" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12526" name="Bulbus Bulbs of Bulbiness" nameId="1140184" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230239" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="12527" name="Worth Publishing" nameId="1140185" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12527" name="Worth Publishing" nameId="1140185" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38467,12 +38483,14 @@
 			<quest_work_item item_id="182213314"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12528" name="A Miserable Companion" nameId="1140186" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12528" name="A Miserable Companion" nameId="1140186" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230407" seq="0" var="0" count="6" />
+		<quest_kill npc_ids="230408" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="12529" name="Rava Recovery" nameId="1140187" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12529" name="Rava Recovery" nameId="1140187" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213315" count="5"/>
 		</collect_items>
@@ -38481,17 +38499,19 @@
 		</rewards>
 		<quest_drop npc_id="701737" item_id="182213315" drop_each_member="1"/>
 	</quest>
-	<quest id="12530" name="Does This Look Inanimate To You?" nameId="1140188" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12530" name="Does This Look Inanimate To You?" nameId="1140188" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230330" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="12531" name="The Great Fruit Robbery" nameId="1140189" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12531" name="The Great Fruit Robbery" nameId="1140189" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230332 232939" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="12532" name="Meating the Quota" nameId="1140190" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12532" name="Meating the Quota" nameId="1140190" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213316" count="7"/>
 		</collect_items>
@@ -38500,7 +38520,7 @@
 		</rewards>
 		<quest_drop npc_id="230331" item_id="182213316" drop_each_member="1"/>
 	</quest>
-	<quest id="12533" name="Shugos Bearing Gifts" nameId="1140191" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12533" name="Shugos Bearing Gifts" nameId="1140191" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38508,7 +38528,7 @@
 			<quest_work_item item_id="182213317"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12534" name="Trade Secrets" nameId="1140192" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12534" name="Trade Secrets" nameId="1140192" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38524,12 +38544,13 @@
 			<quest_work_item item_id="182213319"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12536" name="Lifeline Preserver" nameId="1140194" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12536" name="Lifeline Preserver" nameId="1140194" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230344 230345" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="12537" name="That Which Endures" nameId="1140195" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12537" name="That Which Endures" nameId="1140195" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213320" count="1"/>
 		</collect_items>
@@ -38538,7 +38559,7 @@
 		</rewards>
 		<quest_drop npc_id="230377" item_id="182213320" drop_each_member="1"/>
 	</quest>
-	<quest id="12538" name="Divergent Devolution" nameId="1140196" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12538" name="Divergent Devolution" nameId="1140196" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213321" count="7"/>
 			<collect_item item_id="182213322" count="8"/>
@@ -38550,14 +38571,16 @@
 		<quest_drop npc_id="230343" item_id="182213321" drop_each_member="1"/>
 		<quest_drop npc_id="230340" item_id="182213322" drop_each_member="1"/>
 	</quest>
-	<quest id="12539" name="Twilight of the Skurvs" nameId="1140197" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12539" name="Twilight of the Skurvs" nameId="1140197" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="5897442">
 			<selectable_reward_item item_id="164000076" count="59"/>
 			<selectable_reward_item item_id="164000073" count="59"/>
 			<selectable_reward_item item_id="164000134" count="59"/>
 		</rewards>
+		<quest_kill npc_ids="230334" seq="0" var="0" count="6" />
+		<quest_kill npc_ids="230338" seq="0" var="1" count="6" />
 	</quest>
-	<quest id="12540" name="Stop the Madness!" nameId="1140198" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12540" name="Stop the Madness!" nameId="1140198" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213323" count="3"/>
 		</collect_items>
@@ -38566,12 +38589,13 @@
 		</rewards>
 		<quest_drop npc_id="230371" item_id="182213323" chance="90" drop_each_member="1"/>
 	</quest>
-	<quest id="12541" name="An Inconvenient Truth" nameId="1140199" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12541" name="An Inconvenient Truth" nameId="1140199" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231218" seq="0" var="0" count="1" />
 	</quest>
-	<quest id="12542" name="Hot Lunch Delivery" nameId="1140200" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12542" name="Hot Lunch Delivery" nameId="1140200" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38579,7 +38603,7 @@
 			<quest_work_item item_id="182213324"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12543" name="Tasty Lunch Delivery" nameId="1140201" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12543" name="Tasty Lunch Delivery" nameId="1140201" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38587,12 +38611,13 @@
 			<quest_work_item item_id="182213325"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12544" name="Perinrinerk's Quota" nameId="1140202" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12544" name="Perinrinerk's Quota" nameId="1140202" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230350 230351 230352" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="12545" name="Daeva's Trash is Shugo's Treasure" nameId="1140203" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12545" name="Daeva's Trash is Shugo's Treasure" nameId="1140203" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213326" count="4"/>
 		</collect_items>
@@ -38601,12 +38626,14 @@
 		</rewards>
 		<quest_drop npc_id="701739" item_id="182213326" drop_each_member="1"/>
 	</quest>
-	<quest id="12546" name="Playing Both Sides" nameId="1140204" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12546" name="Playing Both Sides" nameId="1140204" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="5897442">
 			<reward_item item_id="169000010" count="1879"/>
 		</rewards>
+		<quest_kill npc_ids="230346 230347" seq="0" var="0" count="8" />
+		<quest_kill npc_ids="230354" seq="0" var="1" count="3" />
 	</quest>
-	<quest id="12547" name="Breathing Down Shugo's Fur" nameId="1140205" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12547" name="Breathing Down Shugo's Fur" nameId="1140205" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38614,7 +38641,7 @@
 			<quest_work_item item_id="182213327"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12548" name="I Haven't Seen Any Log Book" nameId="1140206" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12548" name="I Haven't Seen Any Log Book" nameId="1140206" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -38622,23 +38649,27 @@
 			<quest_work_item item_id="182213328"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12549" name="Fit for Worms" nameId="1140207" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12549" name="Fit for Worms" nameId="1140207" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="162000119" count="35"/>
 			<selectable_reward_item item_id="162000120" count="35"/>
 		</rewards>
+		<quest_kill npc_ids="230324 230325" seq="0" var="0" count="8" />
+		<quest_kill npc_ids="230328 230329" seq="0" var="1" count="6" />
 	</quest>
-	<quest id="12550" name="Ew... Icky!" nameId="1140208" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12550" name="Ew... Icky!" nameId="1140208" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230318" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12551" name="Rest in Peace" nameId="1140209" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12551" name="Rest in Peace" nameId="1140209" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230326 230327" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="12552" name="Science Isn't Pretty" nameId="1140210" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12552" name="Science Isn't Pretty" nameId="1140210" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213329" count="8"/>
 		</collect_items>
@@ -38648,7 +38679,7 @@
 		<quest_drop npc_id="230322" item_id="182213329" drop_each_member="1"/>
 		<quest_drop npc_id="230323" item_id="182213329" drop_each_member="1"/>
 	</quest>
-	<quest id="12553" name="Mad Science Run Amok!" nameId="1140211" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12553" name="Mad Science Run Amok!" nameId="1140211" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213330" count="11"/>
 		</collect_items>
@@ -38657,7 +38688,7 @@
 		</rewards>
 		<quest_drop npc_id="230385" item_id="182213330" drop_each_member="1"/>
 	</quest>
-	<quest id="12554" name="Seeds of Contamination" nameId="1140212" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12554" name="Seeds of Contamination" nameId="1140212" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213331" count="1"/>
 		</collect_items>
@@ -38668,23 +38699,28 @@
 		</rewards>
 		<quest_drop npc_id="701740" item_id="182213331" drop_each_member="1"/>
 	</quest>
-	<quest id="12555" name="A Simple Plan" nameId="1140213" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12555" name="A Simple Plan" nameId="1140213" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231224 231225" seq="0" var="0" count="3" />
+		<quest_kill npc_ids="231226 231227" seq="0" var="0" count="3" />
 	</quest>
-	<quest id="12556" name="A Dangerous Expedition" nameId="1140214" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12556" name="A Dangerous Expedition" nameId="1140214" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="160003584" count="14"/>
 			<selectable_reward_item item_id="160003585" count="14"/>
 		</rewards>
+		<quest_kill npc_ids="230310" seq="0" var="0" count="6" />
+		<quest_kill npc_ids="230315" seq="0" var="1" count="8" />
 	</quest>
-	<quest id="12557" name="Publish or Perish" nameId="1140215" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12557" name="Publish or Perish" nameId="1140215" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231201" seq="0" var="0" count="2" />
 	</quest>
-	<quest id="12558" name="Your Permanent Record" nameId="1140216" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12558" name="Your Permanent Record" nameId="1140216" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213332" count="1"/>
 			<collect_item item_id="182213333" count="1"/>
@@ -38695,7 +38731,7 @@
 		<quest_drop npc_id="701809" item_id="182213332" drop_each_member="1"/>
 		<quest_drop npc_id="701810" item_id="182213333" drop_each_member="1"/>
 	</quest>
-	<quest id="12559" name="[Group] Danuar Ghost Stories" nameId="1140217" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12559" name="[Group] Danuar Ghost Stories" nameId="1140217" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213334" count="1"/>
 		</collect_items>
@@ -38704,17 +38740,20 @@
 		</rewards>
 		<quest_drop npc_id="231480" item_id="182213334" drop_each_member="1"/>
 	</quest>
-	<quest id="12560" name="Enemies Abound" nameId="1140218" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12560" name="Enemies Abound" nameId="1140218" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231232 231233" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="231234 231235" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12561" name="Have Arms, Will Travel" nameId="1140219" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12561" name="Have Arms, Will Travel" nameId="1140219" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="164000076" count="61"/>
 			<selectable_reward_item item_id="164000073" count="61"/>
 			<selectable_reward_item item_id="164000134" count="61"/>
 		</rewards>
+		<quest_kill npc_ids="230297 230300" seq="0" var="0" count="9" />
 	</quest>
 	<quest id="12562" name="The Blues" nameId="1140220" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="141960" exp="3096681">
@@ -38724,10 +38763,11 @@
 			<quest_work_item item_id="182213335"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12563" name="For Fast Pain Relief, Try Kalgolem" nameId="1140221" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12563" name="For Fast Pain Relief, Try Kalgolem" nameId="1140221" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230295" seq="0" var="0" count="7" />
 	</quest>
 	<quest id="12564" name="The Novun Connection" nameId="1140222" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
@@ -38767,61 +38807,69 @@
 			<finished quest_id="12537"/>
 		</start_conditions>
 	</quest>
-	<quest id="12567" name="[Coin] Get Your Own Supplies" nameId="1141314" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
+	<quest id="12567" name="[Coin] Get Your Own Supplies" nameId="1141314" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="2948155">
 			<reward_item item_id="186000231" count="4"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052314"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230142 230143" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12568" name="[Coin] Arachna Attack" nameId="1141315" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
+	<quest id="12568" name="[Coin] Arachna Attack" nameId="1141315" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="2948155">
 			<reward_item item_id="186000231" count="4"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052315"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230236 230237" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12569" name="[Coin] Keeping Hope Alive" nameId="1141316" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
+	<quest id="12569" name="[Coin] Keeping Hope Alive" nameId="1141316" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="3096157">
 			<reward_item item_id="186000231" count="5"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052314"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230344 230345" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12570" name="[Coin] Scum Splatter" nameId="1141317" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
+	<quest id="12570" name="[Coin] Scum Splatter" nameId="1141317" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="3251515">
 			<reward_item item_id="186000231" count="5"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052315"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230324 230325" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12571" name="[Coin] Encouraging Exploration" nameId="1141318" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
+	<quest id="12571" name="[Coin] Encouraging Exploration" nameId="1141318" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="5" reward_repeat_count="5" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="3251515">
 			<reward_item item_id="186000231" count="5"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052314"/>
 		</extended_rewards>
+		<quest_kill npc_ids="232933" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12800" name="Sneaking!" nameId="1140516" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12800" name="Sneaking!" nameId="1140516" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230132" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="12801" name="The Way Out" nameId="1140517" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12801" name="The Way Out" nameId="1140517" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="5615533">
 			<selectable_reward_item item_id="160003584" count="13"/>
 			<selectable_reward_item item_id="160003585" count="13"/>
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230129" seq="0" var="0" count="8" />
+		<quest_kill npc_ids="230134 230135" seq="0" var="1" count="6" />
 	</quest>
-	<quest id="12802" name="Lesson of the Third Porgus" nameId="1140518" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12802" name="Lesson of the Third Porgus" nameId="1140518" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213454" count="5"/>
 		</collect_items>
@@ -38831,18 +38879,21 @@
 		</rewards>
 		<quest_drop npc_id="230133" item_id="182213454" drop_each_member="1"/>
 	</quest>
-	<quest id="12803" name="[Weekly] Preemptions" nameId="1140519" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12803" name="[Weekly] Preemptions" nameId="1140519" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="2948155">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232540 232541" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232542 233213" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12804" name="Unwanted Visitors" nameId="1140520" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12804" name="Unwanted Visitors" nameId="1140520" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230145" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12805" name="The Lucky Necklace" nameId="1140521" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12805" name="The Lucky Necklace" nameId="1140521" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213455" count="8"/>
 		</collect_items>
@@ -38853,13 +38904,14 @@
 		<quest_drop npc_id="230153" item_id="182213455" drop_each_member="1"/>
 		<quest_drop npc_id="230154" item_id="182213455" drop_each_member="1"/>
 	</quest>
-	<quest id="12806" name="Saving the Scouts" nameId="1140522" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12806" name="Saving the Scouts" nameId="1140522" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230140 230141" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="12807" name="Shopping With the Enemy" nameId="1140523" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12807" name="Shopping With the Enemy" nameId="1140523" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213456" count="4"/>
 		</collect_items>
@@ -38869,18 +38921,21 @@
 		</rewards>
 		<quest_drop npc_id="701741" item_id="182213456" drop_each_member="1"/>
 	</quest>
-	<quest id="12808" name="[Weekly] Hold the Line" nameId="1140524" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12808" name="[Weekly] Hold the Line" nameId="1140524" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="2948155">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232543 232544" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232545 233214" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12809" name="Rumors of the Fungie Queen" nameId="1140525" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12809" name="Rumors of the Fungie Queen" nameId="1140525" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230157" seq="0" var="0" count="12" />
 	</quest>
-	<quest id="12810" name="Wood You Kindly" nameId="1140526" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12810" name="Wood You Kindly" nameId="1140526" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213457" count="9"/>
 		</collect_items>
@@ -38891,29 +38946,35 @@
 		<quest_drop npc_id="230155" item_id="182213457" drop_each_member="1"/>
 		<quest_drop npc_id="230156" item_id="182213457" drop_each_member="1"/>
 	</quest>
-	<quest id="12811" name="Silence is Golden" nameId="1140527" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12811" name="Silence is Golden" nameId="1140527" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230160" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="12812" name="[Weekly] Foothold of Light" nameId="1140528" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12812" name="[Weekly] Foothold of Light" nameId="1140528" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="233234 232546 232547" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232548 233215" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12813" name="[Weekly] Not Your Foothold Now" nameId="1140529" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12813" name="[Weekly] Not Your Foothold Now" nameId="1140529" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232607 232608 232609" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232729 232730 232731" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12814" name="Securing the Drinking Water" nameId="1140530" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12814" name="Securing the Drinking Water" nameId="1140530" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230173" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12815" name="Home Away from Home Improvements" nameId="1140531" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12815" name="Home Away from Home Improvements" nameId="1140531" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213458" count="11"/>
 		</collect_items>
@@ -38923,7 +38984,7 @@
 		</rewards>
 		<quest_drop npc_id="230176" item_id="182213458" drop_each_member="1"/>
 	</quest>
-	<quest id="12816" name="Home Away From Home Cooking" nameId="1140532" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12816" name="Home Away From Home Cooking" nameId="1140532" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213459" count="8"/>
 		</collect_items>
@@ -38933,23 +38994,28 @@
 		</rewards>
 		<quest_drop npc_id="230174" item_id="182213459" drop_each_member="1"/>
 	</quest>
-	<quest id="12817" name="For Better Wartime Vision" nameId="1140533" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12817" name="For Better Wartime Vision" nameId="1140533" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230175" seq="0" var="0" count="20" />
 	</quest>
-	<quest id="12818" name="[Weekly] Protect Our Protectors" nameId="1140534" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12818" name="[Weekly] Protect Our Protectors" nameId="1140534" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232549 232550" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232551 233216" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12819" name="[Weekly] Defend Our Defenders" nameId="1140535" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12819" name="[Weekly] Defend Our Defenders" nameId="1140535" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232610 232611 232612" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232732 232733 232734 233235" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12820" name="Maybe Seraphim Get a Special Rate?" nameId="1140536" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12820" name="Maybe Seraphim Get a Special Rate?" nameId="1140536" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="141960" exp="3096681">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
@@ -38958,7 +39024,7 @@
 			<quest_work_item item_id="182213460"/>
 		</quest_work_items>
 	</quest>
-	<quest id="12821" name="Memory, All Alone in the Baku" nameId="1140537" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12821" name="Memory, All Alone in the Baku" nameId="1140537" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213461" count="1"/>
 		</collect_items>
@@ -38975,7 +39041,7 @@
 			<finished quest_id="12820"/>
 		</start_conditions>
 	</quest>
-	<quest id="12822" name="Lessons from Past Campaigns" nameId="1140538" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12822" name="Lessons from Past Campaigns" nameId="1140538" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213462" count="6"/>
 		</collect_items>
@@ -38986,23 +39052,28 @@
 		<quest_drop npc_id="230223" item_id="182213462" drop_each_member="1"/>
 		<quest_drop npc_id="230224" item_id="182213462" drop_each_member="1"/>
 	</quest>
-	<quest id="12823" name="The Karnif Sleeps Tonight" nameId="1140539" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12823" name="The Karnif Sleeps Tonight" nameId="1140539" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230228 230229" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="12824" name="[Weekly] Creepers at the Gates" nameId="1140540" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12824" name="[Weekly] Creepers at the Gates" nameId="1140540" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232552 232553" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232554 233217" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12825" name="[Weekly] A Probing Task" nameId="1140541" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12825" name="[Weekly] A Probing Task" nameId="1140541" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="233236 232613 232614 232615" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232735 232736 232737" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12826" name="Spooky is as Spooky Does" nameId="1140542" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12826" name="Spooky is as Spooky Does" nameId="1140542" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="164000076" count="61"/>
 			<selectable_reward_item item_id="164000073" count="61"/>
@@ -39010,14 +39081,17 @@
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230270 230271" seq="0" var="0" count="12" />
+		<quest_kill npc_ids="230268" seq="0" var="1" count="5" />
 	</quest>
-	<quest id="12827" name="Protoplasmic Comrades" nameId="1140543" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12827" name="Protoplasmic Comrades" nameId="1140543" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230275 230276" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12828" name="Useful for Something" nameId="1140544" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12828" name="Useful for Something" nameId="1140544" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213463" count="1"/>
 		</collect_items>
@@ -39034,23 +39108,28 @@
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
 	</quest>
-	<quest id="12830" name="[Weekly] Keeping the Keep from Foes" nameId="1140546" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12830" name="[Weekly] Keeping the Keep from Foes" nameId="1140546" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232555 232556" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232557 232558 233218" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12831" name="[Weekly] Keeping the Keep from Fiends" nameId="1140547" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12831" name="[Weekly] Keeping the Keep from Fiends" nameId="1140547" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232616 232617 232618 232619" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232738 232739 232740 232741 233237" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12832" name="An Unpleasant Odor" nameId="1140548" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12832" name="An Unpleasant Odor" nameId="1140548" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230249" seq="0" var="0" count="7" />
 	</quest>
-	<quest id="12833" name="A Tree Grows in Katalam" nameId="1140549" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12833" name="A Tree Grows in Katalam" nameId="1140549" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213464" count="10"/>
 		</collect_items>
@@ -39060,42 +39139,53 @@
 		</rewards>
 		<quest_drop npc_id="230246" item_id="182213464" drop_each_member="1"/>
 	</quest>
-	<quest id="12834" name="[Weekly] Redoubt Referendum" nameId="1140550" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12834" name="[Weekly] Redoubt Referendum" nameId="1140550" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232559 232560" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232561 232562 233219" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12835" name="[Weekly] Redoubt Remainders" nameId="1140551" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12835" name="[Weekly] Redoubt Remainders" nameId="1140551" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232620 232621 232622 232623" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232742 232743 232744 232745 233238" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12836" name="[Group] Reduction in Force" nameId="1140552" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12836" name="[Group] Reduction in Force" nameId="1140552" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="7385391">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 			<reward_item item_id="169000010" count="5982"/>
 		</rewards>
+		<quest_kill npc_ids="231237 231238 231239" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="231240 231241 231242 231243" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12837" name="[Group] Notoriety" nameId="1140553" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12837" name="[Group] Notoriety" nameId="1140553" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards exp="7385391">
 			<selectable_reward_item item_id="162000122" count="73"/>
 			<selectable_reward_item item_id="162000123" count="73"/>
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="231489" seq="0" var="0" count="1" />
 	</quest>
-	<quest id="12838" name="[Weekly] Keeping What Is Ours" nameId="1140554" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12838" name="[Weekly] Keeping What Is Ours" nameId="1140554" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232563 232564" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232565 233220" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12839" name="[Weekly] Bury the Balaur" nameId="1140555" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12839" name="[Weekly] Bury the Balaur" nameId="1140555" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232624 232625 232626" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232746 232747 232748 233239" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12840" name="Must be a Collectible" nameId="1140556" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12840" name="Must be a Collectible" nameId="1140556" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213465" count="1"/>
 		</collect_items>
@@ -39105,74 +39195,79 @@
 		</rewards>
 		<quest_drop npc_id="230299" item_id="182213465" chance="70" drop_each_member="1"/>
 	</quest>
-	<quest id="12841" name="Docile Dangers" nameId="1140557" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
+	<quest id="12841" name="Docile Dangers" nameId="1140557" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ELYOS" category="QUEST">
 		<rewards gold="292440" exp="4923594">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230294" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="12842" name="[Weekly] Enemy to the Right" nameId="1140558" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12842" name="[Weekly] Enemy to the Right" nameId="1140558" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232566 232567 232568 233221" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12843" name="[Weekly] Enemy to the Left" nameId="1140559" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
+	<quest id="12843" name="[Weekly] Enemy to the Left" nameId="1140559" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ELYOS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232627 232628 232629" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="233240 232749 232750 232751" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="12844" name="[Urgent Order] Anastasia's Request" nameId="1141344" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12844" name="[Urgent Order] Anastasia's Request" nameId="1141344" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="3930873" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12845" name="[Urgent Order] Berden's Request" nameId="1141345" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12845" name="[Urgent Order] Berden's Request" nameId="1141345" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="3930873" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12846" name="[Urgent Order] Asmodian Infiltrators" nameId="1141346" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12846" name="[Urgent Order] Asmodian Infiltrators" nameId="1141346" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4128210" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12847" name="[Urgent Order] Diena's Request" nameId="1141347" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12847" name="[Urgent Order] Diena's Request" nameId="1141347" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4128210" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12848" name="[Urgent Order] Egnatia's Request" nameId="1141348" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12848" name="[Urgent Order] Egnatia's Request" nameId="1141348" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4335353" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12849" name="[Urgent Order] Fabiana's Request" nameId="1141349" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12849" name="[Urgent Order] Fabiana's Request" nameId="1141349" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4335353" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12850" name="[Urgent Order] Ginos's Request" nameId="1141350" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12850" name="[Urgent Order] Ginos's Request" nameId="1141350" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4595354" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12851" name="[Urgent Order] Herminia's Request" nameId="1141351" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12851" name="[Urgent Order] Herminia's Request" nameId="1141351" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4595354" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12852" name="[Urgent Order] Iole's Request" nameId="1141352" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="12852" name="[Urgent Order] Iole's Request" nameId="1141352" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ELYOS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4595354" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="12853" name="Cebes' Tempting Proposal" nameId="1141382" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" cannot_share="true" race_permitted="ELYOS" category="QUEST">
+	<quest id="12853" name="Cebes' Tempting Proposal" nameId="1141382" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" cannot_share="true" race_permitted="ELYOS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="186000243" count="10"/>
 		</collect_items>
 		<rewards/>
+		<bonus level="5" type="MEDAL" />
 	</quest>
-	<quest id="12854" name="Objective Based Base Objectives" nameId="1141514" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ELYOS" category="IMPORTANT">
+	<quest id="12854" name="Objective Based Base Objectives" nameId="1141514" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ELYOS" category="IMPORTANT">
 		<rewards gold="133740" exp="2807767"/>
 	</quest>
 	<quest id="12855" name="Glory for All" nameId="1141769" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ELYOS" category="IMPORTANT">
@@ -40658,7 +40753,7 @@
 			<finished quest_id="13529"/>
 		</start_conditions>
 	</quest>
-	<quest id="13550" name="Smelling This Will Do Wonders" nameId="1140298" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13550" name="Smelling This Will Do Wonders" nameId="1140298" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213366" count="3"/>
 		</collect_items>
@@ -40672,22 +40767,25 @@
 		<quest_drop npc_id="232905" item_id="182213366" drop_each_member="1"/>
 		<quest_drop npc_id="232906" item_id="182213366" drop_each_member="1"/>
 	</quest>
-	<quest id="13551" name="What Novun Doth Fear" nameId="1140299" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13551" name="What Novun Doth Fear" nameId="1140299" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230136" seq="0" var="0" count="10" />
 	</quest>
-	<quest id="13552" name="It's a Delicacy in Kamar, I Swear" nameId="1140300" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13552" name="It's a Delicacy in Kamar, I Swear" nameId="1140300" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230137" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="13553" name="Zombocratic Oath" nameId="1140301" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13553" name="Zombocratic Oath" nameId="1140301" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="220680" exp="4008519">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="232865" seq="0" var="0" count="1" />
 	</quest>
-	<quest id="13554" name="Academic Rivalry" nameId="1140302" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13554" name="Academic Rivalry" nameId="1140302" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213367" count="1"/>
 		</collect_items>
@@ -40696,7 +40794,7 @@
 		</rewards>
 		<quest_drop npc_id="701753" item_id="182213367" drop_each_member="1"/>
 	</quest>
-	<quest id="13555" name="Balaur Diplomacy" nameId="1140303" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13555" name="Balaur Diplomacy" nameId="1140303" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213368" count="14"/>
 		</collect_items>
@@ -40707,7 +40805,7 @@
 		<quest_drop npc_id="230320" item_id="182213368" drop_each_member="1"/>
 		<quest_drop npc_id="230321" item_id="182213368" drop_each_member="1"/>
 	</quest>
-	<quest id="13556" name="Take a Ride on the Goldrine Line" nameId="1140304" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13556" name="Take a Ride on the Goldrine Line" nameId="1140304" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" cannot_share="true" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="141960" exp="3096681">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -40716,12 +40814,13 @@
 			<noacquired>13561</noacquired>
 		</start_conditions>
 	</quest>
-	<quest id="13557" name="Crerunerk's Motivational Excercise" nameId="1140305" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13557" name="Crerunerk's Motivational Excercise" nameId="1140305" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="232864" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="13558" name="Keeping a Correct Count" nameId="1140306" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13558" name="Keeping a Correct Count" nameId="1140306" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213369" count="4"/>
 		</collect_items>
@@ -40730,17 +40829,19 @@
 		</rewards>
 		<quest_drop npc_id="701754" item_id="182213369" drop_each_member="1"/>
 	</quest>
-	<quest id="13559" name="Morale Needs Improvement" nameId="1140307" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13559" name="Morale Needs Improvement" nameId="1140307" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230305" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="13560" name="Scary Monsters, Nyerk!" nameId="1140308" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13560" name="Scary Monsters, Nyerk!" nameId="1140308" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230304" seq="0" var="0" count="10" />
 	</quest>
-	<quest id="13561" name="Where Are We Going?" nameId="1140309" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13561" name="Where Are We Going?" nameId="1140309" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" cannot_share="true" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="141960" exp="3096681">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -40749,7 +40850,7 @@
 			<noacquired>13556</noacquired>
 		</start_conditions>
 	</quest>
-	<quest id="13562" name="Mairinerk's Pendant" nameId="1140310" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13562" name="Mairinerk's Pendant" nameId="1140310" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" cannot_share="true" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -40757,7 +40858,7 @@
 			<quest_work_item item_id="182213370"/>
 		</quest_work_items>
 	</quest>
-	<quest id="13563" name="Trading Talent for Tools" nameId="1140311" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13563" name="Trading Talent for Tools" nameId="1140311" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213371" count="4"/>
 		</collect_items>
@@ -40766,7 +40867,7 @@
 		</rewards>
 		<quest_drop npc_id="701755" item_id="182213371" drop_each_member="1"/>
 	</quest>
-	<quest id="13564" name="Securing the Evidence" nameId="1140312" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13564" name="Securing the Evidence" nameId="1140312" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213372" count="6"/>
 		</collect_items>
@@ -40775,18 +40876,22 @@
 		</rewards>
 		<quest_drop npc_id="231008" item_id="182213372" drop_each_member="1"/>
 	</quest>
-	<quest id="13565" name="[Group] Expanding the Stope Area" nameId="1140313" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13565" name="[Group] Expanding the Stope Area" nameId="1140313" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230289" seq="0" var="0" count="9" />
+		<quest_kill npc_ids="231481" seq="0" var="1" count="1" />
 	</quest>
-	<quest id="13566" name="Meeting the Deadline" nameId="1140314" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13566" name="Meeting the Deadline" nameId="1140314" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="162000119" count="35"/>
 			<selectable_reward_item item_id="162000120" count="35"/>
 		</rewards>
+		<quest_kill npc_ids="230291 230290" seq="0" var="0" count="8" />
+		<quest_kill npc_ids="230292" seq="0" var="1" count="11" />
 	</quest>
-	<quest id="13567" name="Grankers!" nameId="1140315" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
+	<quest id="13567" name="Grankers!" nameId="1140315" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="PC_ALL" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213373" count="9"/>
 		</collect_items>
@@ -53455,26 +53560,29 @@
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="22501" name="A Varmint Free Paradise" nameId="1140229" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22501" name="A Varmint Free Paradise" nameId="1140229" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<selectable_reward_item item_id="166050007" count="2"/>
 			<selectable_reward_item item_id="166050008" count="2"/>
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230130 230131" seq="0" var="0" count="12" />
 	</quest>
-	<quest id="22502" name="Clean Up on Spire Aisle" nameId="1140230" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22502" name="Clean Up on Spire Aisle" nameId="1140230" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<selectable_reward_item item_id="166050005" count="3"/>
 			<selectable_reward_item item_id="166050006" count="3"/>
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="701742" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22503" name="These Archons Don't Have Claws..." nameId="1140231" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22503" name="These Archons Don't Have Claws..." nameId="1140231" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231497" seq="0" var="0" count="2" />
 	</quest>
-	<quest id="22504" name="Too Little Butter Over Too Much Bread" nameId="1140232" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22504" name="Too Little Butter Over Too Much Bread" nameId="1140232" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53494,12 +53602,13 @@
 		</rewards>
 		<quest_drop npc_id="230900" item_id="182213511" drop_each_member="1" collecting_step="1"/>
 	</quest>
-	<quest id="22507" name="Of Two Minds" nameId="1140235" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22507" name="Of Two Minds" nameId="1140235" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="232904 232905 232906" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="22508" name="Subterfuge" nameId="1140236" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22508" name="Subterfuge" nameId="1140236" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53517,13 +53626,16 @@
 			<quest_work_item item_id="182213338"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22510" name="On Fastvi's Secret Service" nameId="1140238" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22510" name="On Fastvi's Secret Service" nameId="1140238" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="22511" name="No Brainwashing Allowed" nameId="1140239" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" use_class_reward="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22511" name="No Brainwashing Allowed" nameId="1140239" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" cannot_share="true" use_class_reward="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="5615533"/>
+		<quest_kill npc_ids="230209 230210 230211 230212 230213 230214" seq="0" var="0" count="12" />
+		<quest_kill npc_ids="230216 230217 230218 230219 230220 230221" seq="0" var="0" count="12" />
+		<quest_kill npc_ids="230215" seq="0" var="1" count="1" />
 		<start_conditions>
 			<finished quest_id="22510"/>
 		</start_conditions>
@@ -53559,7 +53671,7 @@
 		<gunner_selectable_reward item_id="101900936"/>
 		<rider_selectable_reward item_id="102100782" count="1"/>
 	</quest>
-	<quest id="22512" name="Scientific Method" nameId="1140240" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22512" name="Scientific Method" nameId="1140240" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213339" count="3"/>
 		</collect_items>
@@ -53568,7 +53680,7 @@
 		</rewards>
 		<quest_drop npc_id="701750" item_id="182213339" drop_each_member="1"/>
 	</quest>
-	<quest id="22513" name="Unlicensed Dentistry" nameId="1140241" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22513" name="Unlicensed Dentistry" nameId="1140241" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213340" count="6"/>
 		</collect_items>
@@ -53578,12 +53690,13 @@
 		<quest_drop npc_id="230207" item_id="182213340" drop_each_member="1"/>
 		<quest_drop npc_id="230208" item_id="182213340" drop_each_member="1"/>
 	</quest>
-	<quest id="22514" name="Snufflers Give Her the Snuffles" nameId="1140242" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22514" name="Snufflers Give Her the Snuffles" nameId="1140242" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230204" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22515" name="Ate the Plates Too" nameId="1140243" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22515" name="Ate the Plates Too" nameId="1140243" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213341" count="8"/>
 		</collect_items>
@@ -53592,33 +53705,38 @@
 		</rewards>
 		<quest_drop npc_id="230222" item_id="182213341" drop_each_member="1"/>
 	</quest>
-	<quest id="22516" name="Changing the Forecast" nameId="1140244" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22516" name="Changing the Forecast" nameId="1140244" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230231" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22517" name="Stopping the Damage" nameId="1140245" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22517" name="Stopping the Damage" nameId="1140245" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230226" seq="0" var="0" count="15" />
 	</quest>
-	<quest id="22518" name="A Mysterious Object" nameId="1140246" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22518" name="A Mysterious Object" nameId="1140246" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="701744" seq="0" var="0" count="3" />
 	</quest>
-	<quest id="22519" name="Unneeded Distractions" nameId="1140247" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22519" name="Unneeded Distractions" nameId="1140247" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230179" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="22520" name="An Important Guest" nameId="1140248" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22520" name="An Important Guest" nameId="1140248" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="5615533">
 			<selectable_reward_item item_id="162000119" count="33"/>
 			<selectable_reward_item item_id="162000120" count="33"/>
 		</rewards>
+		<quest_kill npc_ids="230177" seq="0" var="0" count="14" />
 	</quest>
-	<quest id="22521" name="Covering Up a Mistake" nameId="1140249" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22521" name="Covering Up a Mistake" nameId="1140249" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213342" count="1"/>
 		</collect_items>
@@ -53632,7 +53750,7 @@
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="22523" name="Reason For the Treason" nameId="1140251" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22523" name="Reason For the Treason" nameId="1140251" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213343" count="1"/>
 		</collect_items>
@@ -53654,12 +53772,13 @@
 			<quest_work_item item_id="182213344"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22526" name="Unfinished Exterminations" nameId="1140254" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22526" name="Unfinished Exterminations" nameId="1140254" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230184" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="22527" name="What's in the Box?" nameId="1140255" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22527" name="What's in the Box?" nameId="1140255" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="133740" exp="2807767">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53667,12 +53786,13 @@
 			<quest_work_item item_id="182213345"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22528" name="A Companion with No Way to Return" nameId="1140256" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22528" name="A Companion with No Way to Return" nameId="1140256" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230405 230406" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="22529" name="Daeva Scabs" nameId="1140257" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22529" name="Daeva Scabs" nameId="1140257" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213346" count="5"/>
 		</collect_items>
@@ -53681,17 +53801,19 @@
 		</rewards>
 		<quest_drop npc_id="701745" item_id="182213346" drop_each_member="1"/>
 	</quest>
-	<quest id="22530" name="I Smell a Class Action Lawsuit" nameId="1140258" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22530" name="I Smell a Class Action Lawsuit" nameId="1140258" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230250" seq="0" var="0" count="6" />
 	</quest>
-	<quest id="22531" name="The Rava of Wrath" nameId="1140259" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22531" name="The Rava of Wrath" nameId="1140259" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230252" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="22532" name="Tayga Meat Fit for Vegetarians" nameId="1140260" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22532" name="Tayga Meat Fit for Vegetarians" nameId="1140260" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213347" count="7"/>
 		</collect_items>
@@ -53700,7 +53822,7 @@
 		</rewards>
 		<quest_drop npc_id="230251" item_id="182213347" drop_each_member="1"/>
 	</quest>
-	<quest id="22533" name="Beware Shugos Giving Gifts" nameId="1140261" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22533" name="Beware Shugos Giving Gifts" nameId="1140261" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53708,7 +53830,7 @@
 			<quest_work_item item_id="182213348"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22534" name="No, No, Noborinerk!" nameId="1140262" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22534" name="No, No, Noborinerk!" nameId="1140262" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53724,13 +53846,15 @@
 			<quest_work_item item_id="182213350"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22536" name="Force of Nature" nameId="1140264" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22536" name="Force of Nature" nameId="1140264" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="5897442">
 			<selectable_reward_item item_id="160003584" count="14"/>
 			<selectable_reward_item item_id="160003585" count="14"/>
 		</rewards>
+		<quest_kill npc_ids="230262" seq="0" var="0" count="8" />
+		<quest_kill npc_ids="230263" seq="0" var="1" count="8" />
 	</quest>
-	<quest id="22537" name="Forgotten Defenders" nameId="1140265" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22537" name="Forgotten Defenders" nameId="1140265" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213485" count="9"/>
 		</collect_items>
@@ -53739,7 +53863,7 @@
 		</rewards>
 		<quest_drop npc_id="230266" item_id="182213485" drop_each_member="1"/>
 	</quest>
-	<quest id="22538" name="That's No Ordinary Rotron" nameId="1140266" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22538" name="That's No Ordinary Rotron" nameId="1140266" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213351" count="11"/>
 		</collect_items>
@@ -53748,14 +53872,16 @@
 		</rewards>
 		<quest_drop npc_id="230267" item_id="182213351" drop_each_member="1"/>
 	</quest>
-	<quest id="22539" name="Get Off My Road" nameId="1140267" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22539" name="Get Off My Road" nameId="1140267" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="5897442">
 			<selectable_reward_item item_id="164000076" count="59"/>
 			<selectable_reward_item item_id="164000073" count="59"/>
 			<selectable_reward_item item_id="164000134" count="59"/>
 		</rewards>
+		<quest_kill npc_ids="230254" seq="0" var="0" count="6" />
+		<quest_kill npc_ids="230258" seq="0" var="1" count="6" />
 	</quest>
-	<quest id="22540" name="No Logging Area" nameId="1140268" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22540" name="No Logging Area" nameId="1140268" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213352" count="3"/>
 		</collect_items>
@@ -53764,12 +53890,13 @@
 		</rewards>
 		<quest_drop npc_id="230367" item_id="182213352" chance="90" drop_each_member="1"/>
 	</quest>
-	<quest id="22541" name="Knocking the Wind Out of Them" nameId="1140269" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22541" name="Knocking the Wind Out of Them" nameId="1140269" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231219" seq="0" var="0" count="1" />
 	</quest>
-	<quest id="22542" name="Warm Lunch Delivery" nameId="1140270" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22542" name="Warm Lunch Delivery" nameId="1140270" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53777,7 +53904,7 @@
 			<quest_work_item item_id="182213353"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22543" name="Tasty Lunch Delivery" nameId="1140271" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22543" name="Tasty Lunch Delivery" nameId="1140271" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53785,12 +53912,13 @@
 			<quest_work_item item_id="182213354"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22544" name="An Obstacle in the Logging Area" nameId="1140272" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22544" name="An Obstacle in the Logging Area" nameId="1140272" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230360 230361 230362" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="22545" name="A Part Needed for Repair" nameId="1140273" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22545" name="A Part Needed for Repair" nameId="1140273" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213355" count="4"/>
 		</collect_items>
@@ -53799,12 +53927,14 @@
 		</rewards>
 		<quest_drop npc_id="701747" item_id="182213355" drop_each_member="1"/>
 	</quest>
-	<quest id="22546" name="Master of the Land" nameId="1140274" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22546" name="Master of the Land" nameId="1140274" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="5897442">
 			<reward_item item_id="169000010" count="1879"/>
 		</rewards>
+		<quest_kill npc_ids="230356 230357" seq="0" var="0" count="8" />
+		<quest_kill npc_ids="230364" seq="0" var="1" count="4" />
 	</quest>
-	<quest id="22547" name="Fetching Wood" nameId="1140275" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22547" name="Fetching Wood" nameId="1140275" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53812,7 +53942,7 @@
 			<quest_work_item item_id="182213356"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22548" name="What Must Never Be Seen" nameId="1140276" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22548" name="What Must Never Be Seen" nameId="1140276" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="137760" exp="2948721">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
@@ -53820,23 +53950,28 @@
 			<quest_work_item item_id="182213357"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22549" name="Eliminating the Rival" nameId="1140277" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22549" name="Eliminating the Rival" nameId="1140277" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="162000119" count="35"/>
 			<selectable_reward_item item_id="162000120" count="35"/>
 		</rewards>
+		<quest_kill npc_ids="230270 230271" seq="0" var="0" count="12" />
+		<quest_kill npc_ids="230268" seq="0" var="1" count="5" />
 	</quest>
-	<quest id="22550" name="Cleaning Up the Crash Site" nameId="1140278" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22550" name="Cleaning Up the Crash Site" nameId="1140278" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230272" seq="0" var="0" count="6" />
+		<quest_kill npc_ids="230269" seq="0" var="1" count="10" />
 	</quest>
-	<quest id="22551" name="An Honorable Rest" nameId="1140279" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22551" name="An Honorable Rest" nameId="1140279" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230273 230274" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="22552" name="Investigating the Spirits' World" nameId="1140280" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22552" name="Investigating the Spirits' World" nameId="1140280" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213358" count="1"/>
 		</collect_items>
@@ -53853,28 +53988,33 @@
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
 	</quest>
-	<quest id="22554" name="Unquiet Influence" nameId="1140282" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22554" name="Unquiet Influence" nameId="1140282" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="141960" exp="3096681">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230383 230384" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="22555" name="Research Assistance" nameId="1140283" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22555" name="Research Assistance" nameId="1140283" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231220 231221 231222 231223" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22556" name="Environmental Constraints" nameId="1140284" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22556" name="Environmental Constraints" nameId="1140284" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="160003584" count="14"/>
 			<selectable_reward_item item_id="160003585" count="14"/>
 		</rewards>
+		<quest_kill npc_ids="230282" seq="0" var="0" count="12" />
+		<quest_kill npc_ids="230283" seq="0" var="1" count="1" />
 	</quest>
-	<quest id="22557" name="Hostile Collegiality" nameId="1140285" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22557" name="Hostile Collegiality" nameId="1140285" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231200" seq="0" var="0" count="2" />
 	</quest>
-	<quest id="22558" name="Care to See My Etchings?" nameId="1140286" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22558" name="Care to See My Etchings?" nameId="1140286" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213359" count="1"/>
 			<collect_item item_id="182213360" count="1"/>
@@ -53885,7 +54025,7 @@
 		<quest_drop npc_id="701809" item_id="182213359" drop_each_member="1"/>
 		<quest_drop npc_id="701810" item_id="182213360" drop_each_member="1"/>
 	</quest>
-	<quest id="22559" name="[Group] Spectral Interviews" nameId="1140287" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22559" name="[Group] Spectral Interviews" nameId="1140287" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213361" count="1"/>
 		</collect_items>
@@ -53894,17 +54034,19 @@
 		</rewards>
 		<quest_drop npc_id="231480" item_id="182213361" drop_each_member="1"/>
 	</quest>
-	<quest id="22560" name="Laying the Trap" nameId="1140288" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22560" name="Laying the Trap" nameId="1140288" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="231228 231229 231230 231231" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22561" name="Securing the Gateway" nameId="1140289" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22561" name="Securing the Gateway" nameId="1140289" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="164000076" count="61"/>
 			<selectable_reward_item item_id="164000073" count="61"/>
 			<selectable_reward_item item_id="164000134" count="61"/>
 		</rewards>
+		<quest_kill npc_ids="230297 230300" seq="0" var="0" count="9" />
 	</quest>
 	<quest id="22562" name="But It Was A Magic Rock" nameId="1140290" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="141960" exp="3096681">
@@ -53914,10 +54056,11 @@
 			<quest_work_item item_id="182213362"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22563" name="Preparing for the Worst" nameId="1140291" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22563" name="Preparing for the Worst" nameId="1140291" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000231" count="2"/>
 		</rewards>
+		<quest_kill npc_ids="230295" seq="0" var="0" count="7" />
 	</quest>
 	<quest id="22564" name="The Novun Identity, Part 1" nameId="1140292" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
@@ -53930,7 +54073,7 @@
 		<quest_drop npc_id="230146" item_id="182213363" chance="60" drop_each_member="1" collecting_step="2"/>
 		<quest_drop npc_id="230138" item_id="182213363" chance="60" drop_each_member="1" collecting_step="2"/>
 	</quest>
-	<quest id="22565" name="The Novun Identity, Part 2" nameId="1140293" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22565" name="The Novun Identity, Part 2" nameId="1140293" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="220680" exp="4008519">
 			<selectable_reward_item item_id="110101549"/>
 			<selectable_reward_item item_id="110301445"/>
@@ -53960,53 +54103,59 @@
 			<quest_work_item item_id="182213365"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22567" name="[Coin] Fleecing Stellman" nameId="1141319" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22567" name="[Coin] Fleecing Stellman" nameId="1141319" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="2948155">
 			<reward_item item_id="186000231" count="4"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052314"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230130 230131" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="22568" name="[Coin] C-R-Y-N-A-C-S, Crynacs" nameId="1141320" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22568" name="[Coin] C-R-Y-N-A-C-S, Crynacs" nameId="1141320" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="2948155">
 			<reward_item item_id="186000231" count="4"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052315"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230179" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="22569" name="[Coin] Daeva-Eating Taygas" nameId="1141321" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22569" name="[Coin] Daeva-Eating Taygas" nameId="1141321" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="3096157">
 			<reward_item item_id="186000231" count="5"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052314"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230261" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="22570" name="[Coin] Time to be Heartless" nameId="1141322" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22570" name="[Coin] Time to be Heartless" nameId="1141322" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="3251515">
 			<reward_item item_id="186000231" count="5"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052315"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230275 230276" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="22571" name="[Coin] Griffos, Terrors of the Night" nameId="1141323" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22571" name="[Coin] Griffos, Terrors of the Night" nameId="1141323" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="5" reward_repeat_count="5" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="3251515">
 			<reward_item item_id="186000231" count="5"/>
 		</rewards>
 		<extended_rewards>
 			<reward_item item_id="188052314"/>
 		</extended_rewards>
+		<quest_kill npc_ids="230282" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="22800" name="Lights Out" nameId="1140593" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22800" name="Lights Out" nameId="1140593" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230132" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="22801" name="The Lucky Charm" nameId="1140594" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22801" name="The Lucky Charm" nameId="1140594" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213466" count="8"/>
 		</collect_items>
@@ -54017,13 +54166,14 @@
 		<quest_drop npc_id="230130" item_id="182213466" drop_each_member="1"/>
 		<quest_drop npc_id="230131" item_id="182213466" drop_each_member="1"/>
 	</quest>
-	<quest id="22802" name="Birds of Prey" nameId="1140595" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22802" name="Birds of Prey" nameId="1140595" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230129" seq="0" var="0" count="7" />
 	</quest>
-	<quest id="22803" name="The Great Supply Robbery" nameId="1140596" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22803" name="The Great Supply Robbery" nameId="1140596" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213467" count="4"/>
 		</collect_items>
@@ -54033,26 +54183,31 @@
 		</rewards>
 		<quest_drop npc_id="701748" item_id="182213467" drop_each_member="1"/>
 	</quest>
-	<quest id="22804" name="[Weekly] Scouting Their Graves" nameId="1140597" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22804" name="[Weekly] Scouting Their Graves" nameId="1140597" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="2948155">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232479 232480" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232481 233194" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22805" name="An Unusable Trap" nameId="1140598" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22805" name="An Unusable Trap" nameId="1140598" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="267480" exp="4211650">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230145" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22806" name="Securing the Retreat" nameId="1140599" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22806" name="Securing the Retreat" nameId="1140599" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="5615533">
 			<selectable_reward_item item_id="162000119" count="33"/>
 			<selectable_reward_item item_id="162000120" count="33"/>
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230153 230154" seq="0" var="0" count="6" />
+		<quest_kill npc_ids="230142 230143" seq="0" var="1" count="8" />
 	</quest>
-	<quest id="22807" name="Improving Fortifications" nameId="1140600" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22807" name="Improving Fortifications" nameId="1140600" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213468" count="4"/>
 		</collect_items>
@@ -54062,18 +54217,21 @@
 		</rewards>
 		<quest_drop npc_id="230146" item_id="182213468" drop_each_member="1"/>
 	</quest>
-	<quest id="22808" name="[Weekly] Eliminate Spiralroot Scouts" nameId="1140601" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22808" name="[Weekly] Eliminate Spiralroot Scouts" nameId="1140601" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="2948155">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232482 232483" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232484 233195" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22809" name="Lumbering Lumber" nameId="1140602" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22809" name="Lumbering Lumber" nameId="1140602" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230155 230156" seq="0" var="0" count="12" />
 	</quest>
-	<quest id="22810" name="Rooting Out An Answer" nameId="1140603" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22810" name="Rooting Out An Answer" nameId="1140603" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213469" count="9"/>
 		</collect_items>
@@ -54083,7 +54241,7 @@
 		</rewards>
 		<quest_drop npc_id="230158" item_id="182213469" drop_each_member="1"/>
 	</quest>
-	<quest id="22811" name="Spores For Snores" nameId="1140604" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22811" name="Spores For Snores" nameId="1140604" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213470" count="6"/>
 		</collect_items>
@@ -54093,29 +54251,35 @@
 		</rewards>
 		<quest_drop npc_id="230161" item_id="182213470" drop_each_member="1"/>
 	</quest>
-	<quest id="22812" name="Grating Cries" nameId="1140605" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22812" name="Grating Cries" nameId="1140605" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230160" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="22813" name="[Weekly] The Fighting Foothold" nameId="1140606" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22813" name="[Weekly] The Fighting Foothold" nameId="1140606" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232485 232486" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232487 233196" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22814" name="[Weekly] Adversarial Advancers" nameId="1140607" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22814" name="[Weekly] Adversarial Advancers" nameId="1140607" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232607 232608 232609" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="233234 232729 232730 232731" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22815" name="Crynacs Damage His Calm" nameId="1140608" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22815" name="Crynacs Damage His Calm" nameId="1140608" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230171 230172" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="22816" name="Turtles in a Half Carapace" nameId="1140609" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22816" name="Turtles in a Half Carapace" nameId="1140609" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213471" count="11"/>
 		</collect_items>
@@ -54125,23 +54289,28 @@
 		</rewards>
 		<quest_drop npc_id="230176" item_id="182213471" drop_each_member="1"/>
 	</quest>
-	<quest id="22817" name="They Come in Threes" nameId="1140610" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22817" name="They Come in Threes" nameId="1140610" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="275520" exp="4423082">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230175" seq="0" var="0" count="20" />
 	</quest>
-	<quest id="22818" name="[Weekly] Bloody Them Senseless" nameId="1140611" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22818" name="[Weekly] Bloody Them Senseless" nameId="1140611" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232488 232489" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232490 233197" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22819" name="[Weekly] Bleed Them Dry" nameId="1140612" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22819" name="[Weekly] Bleed Them Dry" nameId="1140612" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3096157">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232610 232611 232612" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="233235 232732 232733 232734" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22820" name="The Missing Messenger" nameId="1140613" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22820" name="The Missing Messenger" nameId="1140613" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="141960" exp="3096681">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
@@ -54150,7 +54319,7 @@
 			<quest_work_item item_id="182213472"/>
 		</quest_work_items>
 	</quest>
-	<quest id="22821" name="The Lost Gift" nameId="1140614" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22821" name="The Lost Gift" nameId="1140614" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213473" count="1"/>
 		</collect_items>
@@ -54167,7 +54336,7 @@
 			<finished quest_id="22820"/>
 		</start_conditions>
 	</quest>
-	<quest id="22822" name="A Sip of Something Cool" nameId="1140615" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22822" name="A Sip of Something Cool" nameId="1140615" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213474" count="6"/>
 		</collect_items>
@@ -54178,29 +54347,35 @@
 		<quest_drop npc_id="230223" item_id="182213474" drop_each_member="1"/>
 		<quest_drop npc_id="230224" item_id="182213474" drop_each_member="1"/>
 	</quest>
-	<quest id="22823" name="And Another Thing" nameId="1140616" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22823" name="And Another Thing" nameId="1140616" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230228 230229" seq="0" var="0" count="11" />
 	</quest>
-	<quest id="22824" name="[Weekly] We Fight in the Shade" nameId="1140617" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22824" name="[Weekly] We Fight in the Shade" nameId="1140617" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232491 232492" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232493 233198" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22825" name="[Weekly] Bury Them Standing" nameId="1140618" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22825" name="[Weekly] Bury Them Standing" nameId="1140618" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232613 232614 232615" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232735 232736 232737 233236" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22826" name="Beware of Intrusion" nameId="1140619" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22826" name="Beware of Intrusion" nameId="1140619" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230196" seq="0" var="0" count="10" />
 	</quest>
-	<quest id="22827" name="Expansion Work" nameId="1140620" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22827" name="Expansion Work" nameId="1140620" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213486" count="7"/>
 		</collect_items>
@@ -54210,37 +54385,45 @@
 		</rewards>
 		<quest_drop npc_id="230197" item_id="182213486" drop_each_member="1"/>
 	</quest>
-	<quest id="22828" name="[Weekly] Scuttle the Irigani Scouts" nameId="1140621" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22828" name="[Weekly] Scuttle the Irigani Scouts" nameId="1140621" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232494 232495" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232496 232497 233199" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22829" name="[Weekly] Irigani Elimination Orders" nameId="1140622" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22829" name="[Weekly] Irigani Elimination Orders" nameId="1140622" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232616 232618 232619" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232738 232739 232740 232741" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22830" name="Preventing the Plague's Spread" nameId="1140623" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22830" name="Preventing the Plague's Spread" nameId="1140623" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="6193362">
 			<selectable_reward_item item_id="160003584" count="14"/>
 			<selectable_reward_item item_id="160003585" count="14"/>
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230326 230327" seq="0" var="0" count="8" />
+		<quest_kill npc_ids="230328 230329" seq="0" var="1" count="6" />
 	</quest>
-	<quest id="22831" name="We Need Reinforcements" nameId="1140624" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22831" name="We Need Reinforcements" nameId="1140624" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230318" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="22832" name="Slippery Little Suckers" nameId="1140625" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22832" name="Slippery Little Suckers" nameId="1140625" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="283920" exp="4645021">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230324 230325" seq="0" var="0" count="8" />
 	</quest>
-	<quest id="22833" name="Unredeemable" nameId="1140626" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22833" name="Unredeemable" nameId="1140626" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213475" count="8"/>
 		</collect_items>
@@ -54251,17 +54434,21 @@
 		<quest_drop npc_id="230322" item_id="182213475" drop_each_member="1"/>
 		<quest_drop npc_id="230323" item_id="182213475" drop_each_member="1"/>
 	</quest>
-	<quest id="22834" name="[Weekly] Hungry and Harried" nameId="1140627" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22834" name="[Weekly] Hungry and Harried" nameId="1140627" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232498 232499" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232500 232501 233200" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22835" name="[Weekly] Harried and Hungry" nameId="1140628" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22835" name="[Weekly] Harried and Hungry" nameId="1140628" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3251515">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232620 232621 232622 232623" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="233238 232742 232743 232744 232745" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22836" name="[Group] Opening Blows" nameId="1140629" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22836" name="[Group] Opening Blows" nameId="1140629" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="7385391">
 			<selectable_reward_item item_id="164000076" count="188"/>
 			<selectable_reward_item item_id="164000073" count="188"/>
@@ -54269,25 +54456,32 @@
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="231237 231238 231239" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="231240 231241 231242 231243" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22837" name="[Group] Ending the Legend" nameId="1140630" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22837" name="[Group] Ending the Legend" nameId="1140630" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards exp="7385391">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 			<reward_item item_id="169000010" count="3988"/>
 		</rewards>
+		<quest_kill npc_ids="231489" seq="0" var="0" count="1" />
 	</quest>
-	<quest id="22838" name="[Weekly] Sweeping Away the Elyos" nameId="1140631" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22838" name="[Weekly] Sweeping Away the Elyos" nameId="1140631" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232502 232503" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232504 233201" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22839" name="[Weekly] Sweeping Away the Balaur" nameId="1140632" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22839" name="[Weekly] Sweeping Away the Balaur" nameId="1140632" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232624 232625 232626" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="233239 232746 232747 232748" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22840" name="A Bit of Ide Reading" nameId="1140633" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22840" name="A Bit of Ide Reading" nameId="1140633" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="182213476" count="1"/>
 		</collect_items>
@@ -54297,72 +54491,78 @@
 		</rewards>
 		<quest_drop npc_id="230299" item_id="182213476" chance="70" drop_each_member="1"/>
 	</quest>
-	<quest id="22841" name="Unfortunate Habitat" nameId="1140634" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22841" name="Unfortunate Habitat" nameId="1140634" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="1" race_permitted="ASMODIANS" category="QUEST">
 		<rewards gold="292440" exp="4923594">
 			<reward_item item_id="186000236" count="1"/>
 			<reward_item item_id="186000243" count="1"/>
 		</rewards>
+		<quest_kill npc_ids="230294" seq="0" var="0" count="9" />
 	</quest>
-	<quest id="22842" name="[Weekly] Past Tense Pass Scouts" nameId="1140635" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22842" name="[Weekly] Past Tense Pass Scouts" nameId="1140635" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="12"/>
 		</rewards>
+		<quest_kill npc_ids="232505 232506" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="232507 233202" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22843" name="[Weekly] Balaur Belated" nameId="1140636" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
+	<quest id="22843" name="[Weekly] Balaur Belated" nameId="1140636" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ASMODIANS" category="QUEST" repeat_cycle="WED">
 		<rewards exp="3446516">
 			<reward_item item_id="186000236" count="8"/>
 		</rewards>
+		<quest_kill npc_ids="232627 232628 232629" seq="0" var="0" count="5" />
+		<quest_kill npc_ids="233240 232749 232750 232751" seq="0" var="0" count="5" />
 	</quest>
-	<quest id="22844" name="[Urgent Order] Watching the Watch" nameId="1141353" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22844" name="[Urgent Order] Watching the Watch" nameId="1141353" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="3930873" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22845" name="[Urgent Order] Batan's Request" nameId="1141354" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22845" name="[Urgent Order] Batan's Request" nameId="1141354" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="3930873" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22846" name="[Urgent Order] Cavloft's Request" nameId="1141355" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22846" name="[Urgent Order] Cavloft's Request" nameId="1141355" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4128210" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22847" name="[Urgent Order] Dagstyrr's Request" nameId="1141356" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22847" name="[Urgent Order] Dagstyrr's Request" nameId="1141356" quest_zone="Katalam" minlevel_permitted="61" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4128210" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22848" name="[Urgent Order] Eyja's Request" nameId="1141357" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22848" name="[Urgent Order] Eyja's Request" nameId="1141357" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4335353" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22849" name="[Urgent Order] Fjotra's Request" nameId="1141358" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22849" name="[Urgent Order] Fjotra's Request" nameId="1141358" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4335353" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22850" name="[Urgent Order] Galmann's Request" nameId="1141359" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22850" name="[Urgent Order] Galmann's Request" nameId="1141359" quest_zone="Katalam" minlevel_permitted="62" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4595354" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22851" name="[Urgent Order] Put Them On Ice" nameId="1141360" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22851" name="[Urgent Order] Put Them On Ice" nameId="1141360" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4595354" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22852" name="[Urgent Order] Ingi's Request" nameId="1141361" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
+	<quest id="22852" name="[Urgent Order] Ingi's Request" nameId="1141361" quest_zone="Katalam" minlevel_permitted="63" max_repeat_count="255" race_permitted="ASMODIANS" category="PUBLIC" repeat_cycle="ALL">
 		<rewards exp="4595354" gp="3">
 			<reward_item item_id="186000236" count="4"/>
 		</rewards>
 	</quest>
-	<quest id="22853" name="The Ceramium Man" nameId="1141383" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="255" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
+	<quest id="22853" name="The Ceramium Man" nameId="1141383" quest_zone="Katalam" minlevel_permitted="60" max_repeat_count="255" cannot_share="true" race_permitted="ASMODIANS" category="QUEST">
 		<collect_items>
 			<collect_item item_id="186000243" count="10"/>
 		</collect_items>
 		<rewards/>
+		<bonus level="5" type="MEDAL" />
 	</quest>
 	<quest id="22854" name="Keep What You Kill" nameId="1141515" quest_zone="Katalam" minlevel_permitted="99" max_repeat_count="1" race_permitted="ASMODIANS" category="IMPORTANT">
 		<rewards gold="133740" exp="2807767"/>

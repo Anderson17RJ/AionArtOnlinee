@@ -31,6 +31,16 @@
 	<base_location id="4226" type="PANESTERRA_ARTIFACT" world="400020000" default_occupier="PEACE" /><!-- Chaos Wind SE -->
 	<base_location id="4227" type="PANESTERRA_ARTIFACT" world="400020000" default_occupier="PEACE" /><!-- Mirage Dance SW -->
 	<base_location id="4228" type="PANESTERRA_ARTIFACT" world="400020000" default_occupier="PEACE" /><!-- Chaos Wind SW -->
+	<!-- Katalam -->
+	<base_location id="71" type="CASUAL" world="600050000" />
+	<base_location id="72" type="CASUAL" world="600050000" />
+	<base_location id="73" type="CASUAL" world="600050000" />
+	<base_location id="74" type="CASUAL" world="600050000" />
+	<base_location id="75" type="CASUAL" world="600050000" />
+	<base_location id="76" type="CASUAL" world="600050000" />
+	<base_location id="77" type="CASUAL" world="600050000" />
+	<base_location id="78" type="CASUAL" world="600050000" />
+	<base_location id="79" type="CASUAL" world="600050000" />
 	<!-- Kaldor -->
 	<base_location id="6090" type="CASUAL" world="600090000" />
 	<base_location id="6091" type="CASUAL" world="600090000" />

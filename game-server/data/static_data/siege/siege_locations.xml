@@ -685,4 +685,15 @@
 		<legion_reward item_id="186000096" item_count="50" />
 		<siege_related_bases ids="4601 4602 4603 4604 4611 4612 4613 4614 4621 4622 4623 4624 4625 4626 4627 4628" />
 	</siege_location>
+
+    <siege_location id="5011" type="FORTRESS" world="600050000" name_id="807221" siege_duration="3600">
+        <siege_reward top="10" item_id="188052363" item_count="1"/>
+        <siege_reward top="20" item_id="188052364" item_count="1"/>
+        <siege_reward top="30" item_id="188052365" item_count="1"/>
+        <siege_reward top="90" item_id="188052366" item_count="1"/>
+        <legion_reward item_id="186000147" item_count="1"/>
+        <legion_reward item_id="186000030" item_count="60"/>
+        <legion_reward item_id="186000031" item_count="110"/>
+        <legion_reward item_id="188051892" item_count="1"/>
+    </siege_location>
 </siege_locations>

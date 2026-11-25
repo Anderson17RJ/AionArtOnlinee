@@ -80,4 +80,8 @@
 		<siegeTime>0 0 19 ? * SUN</siegeTime>
 	</fortress>
 	-->
+
+	<fortress id="5011"> <!-- Katalam - Sillus Festung-->
+		<siegeTime>0 0 21 ? * TUE,WED,SUN</siegeTime>
+	</fortress>
 </siege_schedule>

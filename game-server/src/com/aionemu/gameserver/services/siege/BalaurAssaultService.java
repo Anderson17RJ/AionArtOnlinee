@@ -72,7 +72,7 @@ public class BalaurAssaultService {
 	}
 
 	private boolean calculateFortressAssault(FortressLocation fortress) {
-		if (fortress.getRace() == SiegeRace.BALAUR || !fortress.isVulnerable())
+		if (fortress.getRace() == SiegeRace.BALAUR || !fortress.isVulnerable() || fortress.getTemplate().getAssaultData() == null)
 			return false;
 
 		boolean isBalaurea = fortress.getWorldId() == 210050000 || fortress.getWorldId() == 220070000;
@@ -96,7 +96,8 @@ public class BalaurAssaultService {
 
 	public boolean startAssault(int location, int delay) {
 		Siege<? extends SiegeLocation> siege = SiegeService.getInstance().getSiege(location);
-		if (siege == null || fortressAssaults.containsKey(location) || artifactAssaults.containsKey(location)) {
+		if (siege == null || (siege instanceof FortressSiege && siege.getSiegeLocation().getTemplate().getAssaultData() == null)
+			|| fortressAssaults.containsKey(location) || artifactAssaults.containsKey(location)) {
 			return false;
 		}
 		newAssault(siege, delay);
