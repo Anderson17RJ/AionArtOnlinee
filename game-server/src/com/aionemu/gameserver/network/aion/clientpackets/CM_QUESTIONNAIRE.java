@@ -8,6 +8,7 @@ import com.aionemu.gameserver.model.gameobjects.player.Player;
 import com.aionemu.gameserver.network.aion.AionClientPacket;
 import com.aionemu.gameserver.network.aion.AionConnection.State;
 import com.aionemu.gameserver.services.HTMLService;
+import com.aionemu.gameserver.services.GachaService;
 import com.aionemu.gameserver.services.WardrobeService;
 
 /**
@@ -42,7 +43,7 @@ public class CM_QUESTIONNAIRE extends AionClientPacket {
 	protected void runImpl() {
 		if (objectId > 0) {
 			Player player = getConnection().getActivePlayer();
-			if (!WardrobeService.handleResponse(player, objectId, items))
+			if (!GachaService.handleResponse(player, objectId, items) && !WardrobeService.handleResponse(player, objectId, items))
 				HTMLService.getReward(player, objectId, items);
 		}
 	}

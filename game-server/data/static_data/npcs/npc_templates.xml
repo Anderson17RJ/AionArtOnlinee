@@ -558298,7 +558298,7 @@
 		<bound_radius front="0.25" side="0.35" upper="2" />
 		<talk_info distance="5" delay="3" can_talk_invisible="false" />
 	</npc_template>
-	<npc_template npc_id="832866" level="1" name="lukrunerk" name_id="465703" height="6" title_id="465704" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" attack_speed="2000" hpgauge="3">
+	<npc_template npc_id="832866" level="1" name="lukrunerk" name_id="465703" height="6" title_id="465704" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="USEALL" type="GENERAL" ai="gacha_npc" srange="20" arange="2" attack_speed="2000" hpgauge="3">
 		<stats maxHp="130">
 			<speeds walk="1" group_walk="1" run="6" run_fight="4.2" group_run_fight="4.2" />
 		</stats>

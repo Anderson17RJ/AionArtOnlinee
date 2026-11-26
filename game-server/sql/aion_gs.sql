@@ -1044,3 +1044,14 @@ CREATE TABLE `towns` (
   `level_up_date` timestamp NOT NULL DEFAULT '1970-01-01 07:00:01',
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- ----------------------------
+-- Table structure for `gacha_pity`
+-- ----------------------------
+DROP TABLE IF EXISTS `gacha_pity`;
+CREATE TABLE `gacha_pity` (
+  `player_id` int NOT NULL,
+  `pulls_since_rare` int NOT NULL DEFAULT '0',
+  PRIMARY KEY (`player_id`),
+  CONSTRAINT `gacha_pity_player_fk` FOREIGN KEY (`player_id`) REFERENCES `players` (`id`) ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

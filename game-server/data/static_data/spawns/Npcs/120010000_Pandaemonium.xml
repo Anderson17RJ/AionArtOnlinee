@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <spawns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../spawns.xsd">
 	<spawn_map map_id="120010000">
+		<!-- Gacha: Lukrunerk -->
+		<spawn npc_id="832866" respawn_time="295">
+			<spot x="1188.0000" y="1438.0000" z="209.0908" h="90"/>
+		</spawn>
 		<!-- Claw Captain Lailin -->
 		<spawn npc_id="831835" respawn_time="295">
 			<spot x="1202.6000" y="1441.8000" z="209.0907" h="90"/>
