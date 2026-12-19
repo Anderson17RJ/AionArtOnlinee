@@ -10,6 +10,7 @@ import com.aionemu.gameserver.network.aion.serverpackets.SM_ABYSS_RANK_UPDATE;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_LEGION_EDIT;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
 import com.aionemu.gameserver.services.SiegeService;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.utils.PacketSendUtility;
 import com.aionemu.gameserver.utils.stats.AbyssRankEnum;
 
@@ -36,6 +37,8 @@ public class AbyssPointsService {
 		AbyssRankEnum oldAbyssRank = player.getAbyssRank().getRank();
 		player.getAbyssRank().addAp(amount);
 		int added = player.getAbyssRank().getAp() - oldAp;
+		if (added > 0)
+			BattlePassMissionService.onAbyssPointsEarned(player, added);
 
 		SM_SYSTEM_MESSAGE msg = amount >= 0 ? SM_SYSTEM_MESSAGE.STR_MSG_COMBAT_MY_ABYSS_POINT_GAIN(added) : SM_SYSTEM_MESSAGE.STR_MSG_USE_ABYSSPOINT(-added);
 		PacketSendUtility.sendPacket(player, msg);

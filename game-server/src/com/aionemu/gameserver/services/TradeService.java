@@ -27,6 +27,7 @@ import com.aionemu.gameserver.model.trade.TradeList;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
 import com.aionemu.gameserver.restrictions.PlayerRestrictions;
 import com.aionemu.gameserver.services.abyss.AbyssPointsService;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.services.item.ItemFactory;
 import com.aionemu.gameserver.services.item.ItemPacketService.ItemAddType;
 import com.aionemu.gameserver.services.item.ItemPacketService.ItemDeleteType;
@@ -243,7 +244,9 @@ public class TradeService {
 			items.add(repurchaseItem);
 		}
 		RepurchaseService.getInstance().addRepurchaseItems(player, items);
+		long kinahBeforeSale = inventory.getKinah();
 		inventory.increaseKinah(kinahReward, ItemUpdateType.INC_KINAH_SELL);
+		BattlePassMissionService.onKinahEarned(player, inventory.getKinah() - kinahBeforeSale);
 
 		return true;
 	}

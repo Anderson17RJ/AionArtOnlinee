@@ -27,6 +27,7 @@ import com.aionemu.gameserver.services.item.ItemPacketService.ItemAddType;
 import com.aionemu.gameserver.services.item.ItemPacketService.ItemUpdateType;
 import com.aionemu.gameserver.services.item.ItemService;
 import com.aionemu.gameserver.services.item.ItemService.ItemUpdatePredicate;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.skillengine.task.CraftingTask;
 import com.aionemu.gameserver.utils.PacketSendUtility;
 import com.aionemu.gameserver.utils.PositionUtil;
@@ -81,6 +82,7 @@ public class CraftService {
 					return false;
 				}
 			});
+		BattlePassMissionService.onCraftCompleted(player);
 
 		if (LoggingConfig.LOG_CRAFT) {
 			ItemTemplate itemTemplate = DataManager.ITEM_DATA.getItemTemplate(productItemId);

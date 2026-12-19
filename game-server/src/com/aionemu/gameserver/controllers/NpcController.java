@@ -34,6 +34,7 @@ import com.aionemu.gameserver.services.DialogService;
 import com.aionemu.gameserver.services.DpsCountService;
 import com.aionemu.gameserver.services.RespawnService;
 import com.aionemu.gameserver.services.abyss.AbyssPointsService;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.services.drop.DropRegistrationService;
 import com.aionemu.gameserver.services.drop.DropService;
 import com.aionemu.gameserver.services.event.EventService;
@@ -232,6 +233,7 @@ public class NpcController extends CreatureController<Npc> {
 					if (shouldNotifyQuestEngine)
 						QuestEngine.getInstance().onKill(new QuestEnv(getOwner(), player, 0));
 					EventService.getInstance().onPveKill(player, getOwner());
+					BattlePassMissionService.onPveKill(player, getOwner());
 					player.getCommonData().addExp(rewardXp, Rates.XP_HUNTING, getOwner().getObjectTemplate().getL10n());
 					player.getCommonData().addDp(rewardDp);
 					if (getOwner().getAi().ask(AIQuestion.REWARD_AP)) {

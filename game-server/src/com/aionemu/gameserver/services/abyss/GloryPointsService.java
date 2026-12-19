@@ -4,6 +4,7 @@ import com.aionemu.gameserver.dao.AbyssRankDAO;
 import com.aionemu.gameserver.model.gameobjects.player.Player;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_ABYSS_RANK;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.utils.PacketSendUtility;
 import com.aionemu.gameserver.world.World;
 
@@ -22,10 +23,14 @@ public class GloryPointsService {
 		boolean addToStats = amount > 0;
 		if (player == null) {
 			AbyssRankDAO.addGp(playerObjId, amount, addToStats);
+			if (amount > 0)
+				BattlePassMissionService.onGloryPointsEarned(playerObjId, amount);
 		} else {
 			int oldGp = player.getAbyssRank().getCurrentGP();
 			player.getAbyssRank().addGp(amount, addToStats);
 			int added = player.getAbyssRank().getCurrentGP() - oldGp;
+			if (added > 0)
+				BattlePassMissionService.onGloryPointsEarned(playerObjId, added);
 
 			SM_SYSTEM_MESSAGE msg = amount >= 0 ? SM_SYSTEM_MESSAGE.STR_MSG_GLORY_POINT_GAIN(added) : SM_SYSTEM_MESSAGE.STR_MSG_GLORY_POINT_LOSE(-added);
 			PacketSendUtility.sendPacket(player, msg);

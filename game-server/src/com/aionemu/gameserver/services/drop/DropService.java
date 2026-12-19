@@ -30,6 +30,7 @@ import com.aionemu.gameserver.model.templates.item.ItemTemplate;
 import com.aionemu.gameserver.network.aion.serverpackets.*;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_LOOT_STATUS.Status;
 import com.aionemu.gameserver.services.RespawnService;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.services.item.ItemService;
 import com.aionemu.gameserver.services.item.ItemService.ItemUpdatePredicate;
 import com.aionemu.gameserver.services.toypet.PetService;
@@ -331,7 +332,10 @@ public class DropService {
 		if (itemId == ItemId.KINAH) {
 			var team = player.getCurrentTeam();
 			if (team == null) {
-				requestedItem.setCount(ItemService.addItem(player, itemId, requestedItem.getCount()));
+				long count = requestedItem.getCount();
+				long remainingCount = ItemService.addItem(player, itemId, count);
+				requestedItem.setCount(remainingCount);
+				BattlePassMissionService.onKinahEarned(player, count - remainingCount);
 			} else {
 				List<Player> entitledPlayers = team
 					.filterMembers(m -> m.isOnline() && !m.isDead() && !m.isMentor() && PositionUtil.isInRange(m, player, GroupConfig.GROUP_MAX_DISTANCE));
@@ -416,6 +420,7 @@ public class DropService {
 		for (int i = players.size() - 1; i >= 0; i--) {
 			long count = i == 0 ? item.getCount() : countPerPlayer;
 			long remainingCount = ItemService.addItem(players.get(i), item.getDropTemplate().getItemId(), count);
+			BattlePassMissionService.onKinahEarned(players.get(i), count - remainingCount);
 			item.setCount(item.getCount() - count + remainingCount);
 		}
 	}

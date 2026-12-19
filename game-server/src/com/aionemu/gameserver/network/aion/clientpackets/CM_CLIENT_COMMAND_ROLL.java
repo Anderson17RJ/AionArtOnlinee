@@ -7,6 +7,7 @@ import com.aionemu.gameserver.model.gameobjects.player.Player;
 import com.aionemu.gameserver.network.aion.AionClientPacket;
 import com.aionemu.gameserver.network.aion.AionConnection.State;
 import com.aionemu.gameserver.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
+import com.aionemu.gameserver.services.battlepass.BattlePassService;
 import com.aionemu.gameserver.utils.PacketSendUtility;
 
 /**
@@ -30,6 +31,10 @@ public class CM_CLIENT_COMMAND_ROLL extends AionClientPacket {
 	@Override
 	protected void runImpl() {
 		Player player = getConnection().getActivePlayer();
+		if (BattlePassService.isBattlePassRequest(maxRoll)) {
+			BattlePassService.handleRequest(player, maxRoll);
+			return;
+		}
 		if (maxRoll <= 0) // client sends 100 on /roll 0 but negative numbers are passed through for whatever reason
 			maxRoll = 100;
 		int roll = Rnd.get(1, maxRoll);

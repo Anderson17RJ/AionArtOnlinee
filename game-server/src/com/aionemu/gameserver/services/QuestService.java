@@ -33,6 +33,7 @@ import com.aionemu.gameserver.model.items.ItemId;
 import com.aionemu.gameserver.model.skill.PlayerSkillEntry;
 import com.aionemu.gameserver.model.team.alliance.PlayerAlliance;
 import com.aionemu.gameserver.model.team.common.legacy.LootRuleType;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.model.team.group.PlayerGroup;
 import com.aionemu.gameserver.model.templates.QuestTemplate;
 import com.aionemu.gameserver.model.templates.npc.NpcTemplate;
@@ -219,8 +220,11 @@ public final class QuestService {
 
 	private static void giveReward(QuestEnv env, Rewards rewards) {
 		Player player = env.getPlayer();
-		if (rewards.getKinah() != 0)
+		if (rewards.getKinah() != 0) {
+			long kinahBeforeReward = player.getInventory().getKinah();
 			player.getInventory().increaseKinah(Rates.QUEST_KINAH.calcResult(player, rewards.getKinah()), ItemUpdateType.INC_KINAH_QUEST);
+			BattlePassMissionService.onKinahEarned(player, player.getInventory().getKinah() - kinahBeforeReward);
+		}
 		if (rewards.getExp() != 0) {
 			NpcTemplate npcTemplate = DataManager.NPC_DATA.getNpcTemplate(env.getTargetId());
 			player.getCommonData().addExp(rewards.getExp(), Rates.XP_QUEST, npcTemplate != null ? npcTemplate.getL10n() : null);

@@ -34,6 +34,7 @@ import com.aionemu.gameserver.questEngine.QuestEngine;
 import com.aionemu.gameserver.questEngine.model.QuestEnv;
 import com.aionemu.gameserver.services.abyss.AbyssPointsService;
 import com.aionemu.gameserver.services.abyss.AbyssService;
+import com.aionemu.gameserver.services.battlepass.BattlePassMissionService;
 import com.aionemu.gameserver.services.conquerorAndProtectorSystem.ConquerorAndProtectorService;
 import com.aionemu.gameserver.services.event.EventService;
 import com.aionemu.gameserver.services.item.ItemPacketService.ItemAddType;
@@ -112,6 +113,7 @@ public class PvpService {
 		if (!killers.isEmpty()) {
 			for (Player killer : killers) {
 				killer.getAbyssRank().incrementAllKills();
+				BattlePassMissionService.onPvpKill(killer);
 				if (CustomConfig.ENABLE_KILL_REWARD) {
 					int kills = killer.getAbyssRank().getAllKill();
 					for (KillBountyTemplate template : killBounties) {
